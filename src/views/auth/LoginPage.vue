@@ -4,6 +4,7 @@
       <div class="form-heading">
         <p class="eyebrow">WELCOME BACK</p>
         <h2>Sign in to MeatUp</h2>
+        <p>Manage your orders and get fresh cuts delivered.</p>
       </div>
       <ion-text v-if="errorMessage" color="danger"
         ><p class="message">{{ errorMessage }}</p></ion-text
